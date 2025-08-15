@@ -1,0 +1,22 @@
+.timer{
+    display: flex;
+    justify-content: center;
+    margin: 45px auto;
+    gap: 30px;
+}
+
+.field{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.value{
+    font: 800 3em 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.label{
+    font: 1em 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
